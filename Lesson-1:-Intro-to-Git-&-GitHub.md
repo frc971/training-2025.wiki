@@ -141,9 +141,9 @@
  git push --set-upstream <new-branch-name> 
  ```
 
-- Remove commits from old branch: run the following command and mark the commits you want to remove as ```drop```
+- Remove commits from old branch (do for all commits cherrypicked)
  ```
- git rebase -i HEAD~N 
+ git revert [commit hash]
  ```
 - Push your changes to your old branch
  ```
