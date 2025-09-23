@@ -102,7 +102,7 @@
    > Note: Never commit directly to main
 
 ## PR Workflow 
-- Go onto main & update main to its most recent version
+- Go onto main & update main to its most recent version (starts your directory with the most recent code)
   ```
   git checkout main
   git pull
@@ -118,8 +118,38 @@
   git push 
   ```
   (follow the advice for git push)
-- Make a **new branch for every change**
-  
+- Make a **new branch for every task in the training program, and every feature/fix you make in the codebase**
+
+## How to revert your changes and move them to another branch
+- You have some commits on your old branch that are part of what should be in another branch
+- Identify the commits that you want on your new branch
+ ```
+ git log --oneline
+ ```
+- Create a new branch from main (make a clean branch) 
+ ```
+ git switch main
+ git pull origin main  
+ git switch -c lesson-3
+ ```
+- Cherrypick/add the commits from your old branch to your new branch
+ ```
+ git cherry-pick <commit-hash> # the commit hashes you noted down from the git log command
+ ```
+- Push your changes to your new branch 
+ ```
+ git push --set-upstream <new-branch-name> 
+ ```
+
+- Remove commits from old branch: run the following command and mark the commits you want to remove as ``drop```
+ ```
+ git rebase -i HEAD~N 
+ ```
+- Push your changes to your old branch
+ ```
+ git push
+ ```
+ 
 
 ## Basic Git Commands
 
