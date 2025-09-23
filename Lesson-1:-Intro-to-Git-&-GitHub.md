@@ -101,6 +101,26 @@
 
    > Note: Never commit directly to main
 
+## PR Workflow 
+- Go onto main & update main to its most recent version
+  ```
+  git checkout main
+  git pull
+  ```
+- Make a new branch off main to put your future changes on
+  ```
+  git switch -c branch-name
+  ```
+- Make changes then commit by 
+  ``` 
+  git add .
+  git commit -m "your commit msg"
+  git push 
+  ```
+  (follow the advice for git push)
+- Make a **new branch for every change**
+  
+
 ## Basic Git Commands
 
 - Clone (make a copy) of an existing repo
