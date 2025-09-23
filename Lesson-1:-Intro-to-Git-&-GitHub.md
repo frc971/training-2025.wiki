@@ -111,7 +111,7 @@
   ```
   git switch -c branch-name
   ```
-- Make changes then commit by 
+- Make changes then commit & click the link given when you push to make a PR 
   ``` 
   git add .
   git commit -m "your commit msg"
@@ -136,7 +136,7 @@
  ```
  git cherry-pick <commit-hash> # the commit hashes you noted down from the git log command
  ```
-- Push your changes to your new branch 
+- Push your changes to your new branch & click the link it gives you to make a PR 
  ```
  git push --set-upstream <new-branch-name> 
  ```
