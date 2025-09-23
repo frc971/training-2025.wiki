@@ -109,7 +109,7 @@
   ```
 - Make a new branch off main to put your future changes on
   ```
-  git switch -c branch-name
+  git checkout -b branch-name
   ```
 - Make changes then commit & click the link given when you push to make a PR 
   ``` 
@@ -130,7 +130,7 @@
  ```
  git switch main
  git pull origin main  
- git switch -c lesson-3
+ git checkout -b lesson-3
  ```
 - Cherrypick/add the commits from your old branch to your new branch
  ```
